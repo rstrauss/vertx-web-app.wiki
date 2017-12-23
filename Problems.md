@@ -21,9 +21,11 @@ OK: This seems to be working...
 
 ### [Maven](#Maven)
 
-OK: I'm new to maven, but it seems to work, so far.
+OK: I'm new to maven, but it seems to work, so far. ([The documentation is pretty sloppy](http://vertx.io/docs/vertx-mysql-postgresql-client/java/#_in_a_regular_application) about the dependencies (doesn't specify all the groupIds and artifactIds, versions are old, says "mysdql" instead of "mysql"), but I think I've got it working.)
 
 Note: It's easy to make maven projects that don't work with eclipse (such as [github.com/susom/database](https://github.com/susom/database)), so I started this as an eclipse maven project.
+
+**Problem:** I don't understand the "Main-Class" and "Main-Verticle" entries. Don't I want a single Main that launches the verticles?  Or, wouldn't I want to specify all the verticles?  What's the Main-Class for?
 
 ### [Sessions](#Sessions)
 
