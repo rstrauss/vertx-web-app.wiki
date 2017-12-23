@@ -6,6 +6,9 @@
 Run the main() method in:  src/main/java/org/myorg/backend/ApiServer.java  
 It prints out the database properties in a mysql command-line.  The command line works for me, but the program can't make a connection.
 
+**Shortcoming:** according to the [doc](http://vertx.io/docs/vertx-mysql-postgresql-client/java/#_note_about_stored_procedures) 
+"call" and "callWithParams" are not implemented, so it won't work with stored procedures
+
 ## [Logging](#Logging)
 
 **BUG?:**  I want to use SLF4J, but I haven't set it up yet. Yet I'm getting SLF4J "Failed to load..." messages... Maybe it's because database uses it?  But I'm not even using that, yet...  Probably this won't be a problem, but I'm curious about why it's happening...
